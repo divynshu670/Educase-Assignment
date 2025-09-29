@@ -1,0 +1,105 @@
+:root {
+  --gap: 10px;
+}
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu,
+    "Helvetica Neue", Arial;
+  margin: 20px;
+}
+h1 {
+  font-size: 20px;
+  margin: 0 0 12px;
+}
+.app {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+.controls {
+  width: 420px;
+}
+.cube-display {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.faces-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 28px);
+  grid-auto-rows: 28px;
+  gap: 4px;
+}
+.face-cell {
+  width: 28px;
+  height: 28px;
+  border: 1px solid #222;
+  border-radius: 3px;
+  box-sizing: border-box;
+}
+.face-label {
+  font-size: 12px;
+  margin: 6px 0;
+}
+.btn {
+  padding: 8px 10px;
+  margin-right: 8px;
+  border-radius: 6px;
+  border: 1px solid #aaa;
+  background: #f4f4f4;
+  cursor: pointer;
+}
+.btn:active {
+  transform: translateY(1px);
+}
+.moves-list {
+  max-height: 320px;
+  overflow: auto;
+  border: 1px dashed #ddd;
+  padding: 8px;
+  background: #fafafa;
+}
+input[type="text"] {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 190px;
+}
+.big-btn {
+  padding: 10px 12px;
+  margin: 6px 0;
+}
+.step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 6px 0;
+}
+.mini-cube {
+  display: grid;
+  grid-template-columns: repeat(3, 12px);
+  grid-auto-rows: 12px;
+  gap: 1px;
+}
+.mini-cube .cell {
+  width: 12px;
+  height: 12px;
+  border: 1px solid #222;
+}
+.footer {
+  margin-top: 18px;
+  font-size: 13px;
+  color: #444;
+}
+pre {
+  white-space: pre-wrap;
+  background: #fff;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #eee;
+}
+.algorithm-controls {
+  margin-top: 10px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}

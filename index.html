@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Rubik's Cube — Assignment</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Rubik's Cube — Assignment (with Solver Algorithm)</h1>
+    <div class="app">
+      <div class="controls">
+        <div>
+          <button class="btn big-btn" id="scrambleBtn">
+            Scramble (20 moves)
+          </button>
+          <button class="btn big-btn" id="solveBtn">
+            Solve (undo scramble)
+          </button>
+          <button class="btn big-btn" id="resetBtn">Reset (solved)</button>
+        </div>
+
+        <div style="margin-top: 10px">
+          <div style="margin-bottom: 6px">
+            Manual moves (click buttons or enter notation). Supported:
+            <code>R,R',R2,U,F,L,B,D</code> etc.
+          </div>
+          <div style="margin-bottom: 8px">
+            <button class="btn" data-move="U">U</button>
+            <button class="btn" data-move="U'">U'</button>
+            <button class="btn" data-move="U2">U2</button>
+
+            <button class="btn" data-move="R">R</button>
+            <button class="btn" data-move="R'">R'</button>
+            <button class="btn" data-move="R2">R2</button>
+
+            <button class="btn" data-move="F">F</button>
+            <button class="btn" data-move="F'">F'</button>
+            <button class="btn" data-move="F2">F2</button>
+
+            <button class="btn" data-move="L">L</button>
+            <button class="btn" data-move="L'">L'</button>
+            <button class="btn" data-move="L2">L2</button>
+
+            <button class="btn" data-move="D">D</button>
+            <button class="btn" data-move="D'">D'</button>
+            <button class="btn" data-move="D2">D2</button>
+
+            <button class="btn" data-move="B">B</button>
+            <button class="btn" data-move="B'">B'</button>
+            <button class="btn" data-move="B2">B2</button>
+          </div>
+
+          <div
+            style="
+              display: flex;
+              gap: 8px;
+              align-items: center;
+              margin-bottom: 10px;
+            "
+          >
+            <input id="manualMoveInput" placeholder="e.g. R U R' U' " />
+            <button class="btn" id="applyNotation">Apply</button>
+          </div>
+        </div>
+
+        <div class="algorithm-controls">
+          <h3>Solver Algorithm</h3>
+          <button class="btn big-btn" id="algorithmSolveBtn">
+            Solve with Algorithm
+          </button>
+          <div style="margin-top: 8px; font-size: 12px; color: #666">
+            Uses a layer-by-layer solving approach
+          </div>
+        </div>
+
+        <div style="margin-top: 10px">
+          <div class="face-label">Scramble (recorded):</div>
+          <div class="moves-list" id="scrambleList">—</div>
+        </div>
+
+        <div style="margin-top: 10px">
+          <div class="face-label">Solve steps:</div>
+          <div class="moves-list" id="solveList">—</div>
+        </div>
+      </div>
+
+      <div class="cube-display">
+        <div class="face-label">Cube (net):</div>
+        <div id="cubeNet" class="faces-grid"></div>
+
+        <div class="face-label">Step-by-step snapshots:</div>
+        <div id="stepsContainer"></div>
+
+        <div class="footer">
+          <strong>Notes:</strong> This project uses an OO cube model and
+          supports manual rotations, scramble generation, and a solver algorithm
+          that can solve any cube state using a layer-by-layer approach.
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
